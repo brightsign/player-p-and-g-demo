@@ -1,3 +1,5 @@
+# DEPRECATED - use https://github.com/BrightSign-Playground/prometheus-grafana-extension
+
 # BrightSign Extension: Prometheus + Grafana
 
 **FOR INTERNAL AND DEMONSTRATION USE ONLY - NOT RECOMMENDED FOR USE ON PRODUCTION PLAYERS**
